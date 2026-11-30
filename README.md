@@ -7,7 +7,7 @@ A Stream Deck plugin that shows the battery percentage of a chosen Bluetooth dev
 ## Requirements
 
 - Stream Deck 7.1 or newer
-- Node.js 20+ (for building)
+- Node.js 24+ (for building)
 
 ## Getting started
 

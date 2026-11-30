@@ -1,6 +1,21 @@
-# Node.js
+# Node.js (from github/gitignore Node.gitignore)
 node_modules/
+npm-debug.log*
+.npm
+.env
+.env.*
 
-# Stream Deck files
+# Stream Deck (from Elgato's template)
 *.sdPlugin/bin
 *.sdPlugin/logs
+*.streamDeckPlugin
+
+# VS Code: keep shared project config, ignore personal files (from github/gitignore VisualStudioCode.gitignore)
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# OS clutter
+.DS_Store
+Thumbs.db
