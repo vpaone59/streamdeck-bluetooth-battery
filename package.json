@@ -1,7 +1,8 @@
 {
     "scripts": {
         "build": "rollup -c",
-        "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.vpaone59.bluetooth-battery\""
+        "watch": "rollup -c -w --watch.onEnd=\"streamdeck restart com.vpaone59.bluetooth-battery\"",
+        "list-devices": "node scripts/list-devices.ts"
     },
     "type": "module",
     "devDependencies": {
