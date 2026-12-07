@@ -4,11 +4,11 @@
 	"Author": "vpaone59",
 	"Actions": [
 		{
-			"Name": "Counter",
-			"UUID": "com.vpaone59.bluetooth-battery.increment",
+			"Name": "Device Battery",
+			"UUID": "com.vpaone59.bluetooth-battery.device",
 			"Icon": "imgs/actions/counter/icon",
-			"Tooltip": "Displays a count, which increments by one on press.",
-			"PropertyInspectorPath": "ui/increment-counter.html",
+			"Tooltip": "Shows the battery level of a Bluetooth device.",
+			"PropertyInspectorPath": "ui/device-battery.html",
 			"Controllers": [
 				"Keypad"
 			],
