@@ -1,4 +1,6 @@
-import { action, type KeyDownEvent, SingletonAction, type WillAppearEvent } from "@elgato/streamdeck";
+import streamDeck, { action, type KeyDownEvent, SingletonAction, type WillAppearEvent } from "@elgato/streamdeck";
+
+import { getBluetoothDevices } from "../bluetooth";
 
 /**
  * Settings saved for each key. Stream Deck stores these for us.
@@ -19,6 +21,13 @@ export class DeviceBattery extends SingletonAction<BatterySettings> {
 	}
 
 	override async onKeyDown(ev: KeyDownEvent<BatterySettings>): Promise<void> {
-		await ev.action.showOk();
+		try {
+			const devices = await getBluetoothDevices(true);
+			streamDeck.logger.info(`Found ${devices.length} Bluetooth devices`, devices);
+			await ev.action.showOk();
+		} catch (e) {
+			streamDeck.logger.error("Failed to read Bluetooth devices", e);
+			await ev.action.showAlert();
+		}
 	}
 }
